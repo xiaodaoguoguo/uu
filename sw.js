@@ -1,6 +1,6 @@
 // 抓果叽的 Service Worker：讓遊戲可以「加到主畫面」、離線也能打開。
 // 策略：有網路時一律先拿最新版（每週更新才會馬上生效），拿不到才用上次存下來的。
-const CACHE = 'guoji-478cda3a26';
+const CACHE = 'guoji-345892b204';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
